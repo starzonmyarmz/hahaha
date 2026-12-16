@@ -27,6 +27,7 @@ Work on the editor in a browser against the mock: `cd ui && python3 -m http.serv
 - `plugin/src/params.rs`: the parameters. Their defaults come from `Settings::default()`, and `settings()` turns them into the engine's `Settings`.
 - `plugin/src/lib.rs`: host plumbing, plugin IDs, `PAGE` (title, window size, version), the host's transport and the `engaged` light.
 - `plugin/src/editor.rs`, `bridge.rs`: the webview editor and its message bridge, with nothing specific to Ha Ha Ha. `editor::Lights` sends named on/off states that aren't parameters to the page.
+- `packaging/hahaha.rb`: the cask template `starzonmyarmz/homebrew-tap` renders from each release.
 - `plugin/tests/`: engine tests and golden renders in `golden/`. `support/` has the test tone and golden helpers.
 - `ui/index.html`: the whole editor, compiled into the plugin, with a hand-written mock bridge (`mockBridge()`) for running it in a browser.
 - `xtask/`, `bundler.toml`: nice-plug's bundler.
