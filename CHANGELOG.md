@@ -4,7 +4,12 @@ What changed for people using Ha Ha Ha, newest first. Code-only work stays in th
 
 ## [Unreleased]
 
+### Changed
+
+- The Mix knob is now called Blend, to match the wet/dry knob on the rest of the plugins. It works the same, and saved projects keep their setting.
+
 ### Added
+
 - Install it on macOS with Homebrew: `brew install --cask starzonmyarmz/tap/hahaha`, or every plugin at once with the `starzonmyarmz/tap/audio-plugins` cask. The cask clears the quarantine flag, so your DAW loads it without the Terminal step.
 
 ## [0.2.0] - 2026-11-23
