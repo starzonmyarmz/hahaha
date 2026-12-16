@@ -2,7 +2,7 @@
 
 Tempo-synced stutter and beat repeat, from rolls to tape stops: a VST3 and CLAP plugin
 
-<img src="docs/hahaha.png" width="337" alt="Ha Ha Ha, a bubblegum-pink pedal printed in maroon, with a Hold/Latch toggle and a red LED over five cream knobs with chrome skirts (Rate, Fade, Bend, Roll, Mix), a cream preset window between chrome arrow buttons, and a wide hinged treadle printed with a laughing skull spilling HA HA HA above a ribbed rubber pad">
+<img src="docs/hahaha.png" width="337" alt="Ha Ha Ha, a bubblegum-pink pedal printed in maroon, with a Hold/Latch toggle and a red LED over five cream knobs with chrome skirts (Rate, Fade, Bend, Roll, Blend), a cream preset window between chrome arrow buttons, and a wide hinged treadle printed with a laughing skull spilling HA HA HA above a ribbed rubber pad">
 
 A repeater pedal for macOS and Windows. Hold the treadle and it grabs the last beat division you played
 and stutters it on the grid, locked to your host's tempo. Let go and
@@ -36,7 +36,7 @@ automated in the studio.
 | Fade | 0–100% | Each repeat gets quieter, by up to 12 dB a repeat |
 | Bend | −100–100% | Left slows the repeats into a tape stop, right speeds them up into a riser. Pitch and speed move together, like tape |
 | Roll | 0–100% | Each repeat gets shorter, down to half the last one at 100% (1/8, 1/16, 1/32…) |
-| Mix | 0–100% | Live signal against repeats. At 50% both are at full level; at 100% the live signal is cut while repeating |
+| Blend | 0–100% | Live signal against repeats. At 50% both are at full level; at 100% the live signal is cut while repeating |
 | Trigger | Hold / Latch | Hold repeats while the treadle is down. Latch starts on one tap and stops on the next |
 | Repeat | On / Off | The treadle. Map it to a footswitch or automate it |
 
@@ -58,7 +58,7 @@ and leaves Trigger alone, and the host records it like any other
 control change. The window shows the preset's name while the knobs
 match it, and Custom once you change something.
 
-| Preset | Rate | Fade | Bend | Roll | Mix |
+| Preset | Rate | Fade | Bend | Roll | Blend |
 |---|---|---|---|---|---|
 | Stutter | 1/16 | 0 | 0 | 0 | 100 |
 | Roll | 1/8 | 0 | 0 | 60 | 100 |

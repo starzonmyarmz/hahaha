@@ -93,7 +93,7 @@ impl Default for HaHaHaParams {
             fade: percent("Fade", s.fade, 0.0),
             bend: percent("Bend", s.bend, -100.0),
             roll: percent("Roll", s.roll, 0.0),
-            mix: percent("Mix", s.mix, 0.0),
+            mix: percent("Blend", s.mix, 0.0),
             trigger: EnumParam::new("Trigger", Trigger::Hold),
             repeat: BoolParam::new("Repeat", false),
         }
