@@ -4,6 +4,9 @@ What changed for people using Ha Ha Ha, newest first. Code-only work stays in th
 
 ## [Unreleased]
 
+### Changed
+- The Mix knob is now called Blend, to match the wet/dry knob on the rest of the plugins. It works the same, and saved projects keep their setting.
+
 ## [0.2.0] - 2026-11-23
 
 ### Added
